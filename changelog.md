@@ -1,5 +1,11 @@
 # Changelog
 
+## 2.2.1
+
+- Fixed resetting to defaults not fully refreshing the saved settings.
+
+Updated for patch 12.1.5.
+
 ## 2.2.0
 
 - UI improvements.
