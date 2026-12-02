@@ -1,9 +1,9 @@
-## Interface: 120105, 120100
+## Interface: 120107, 120105, 120100
 ## Title: MiniMythickeys
 ## Notes: Responds to "!key" and "!keys" in party/raid/guild chat. Use /key or /keys to view all keystones.
 ## Category: Mini
 ## Author: Verz
-## Version: 2.2.1
+## Version: 2.2.2
 ## IconTexture: Interface\AddOns\MiniMythicKeys\Icon.blp
 ## X-Curse-Project-ID: 1418981
 ## SavedVariables: LibMythicKeystoneDB MiniMythicKeysDB

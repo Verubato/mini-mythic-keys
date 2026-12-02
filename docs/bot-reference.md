@@ -12,9 +12,9 @@ MiniMythicKeys does three things around Mythic+ keystones:
 
 | Item | Value |
 |---|---|
-| Addon version | 2.2.1 |
+| Addon version | 2.2.2 |
 | Author | Verz |
-| Interface versions (TOC) | 120105, 120100 (Retail only) |
+| Interface versions (TOC) | 120107, 120105, 120100 (Retail only) |
 | Saved variables | LibMythicKeystoneDB, MiniMythicKeysDB (both account-wide) |
 | Slash commands | /key, /keys (toggle the keystone window); /allkeys (post party keys to chat); /minimythickeys, /minimk, /mmk, /minikeys, /mkeys (open the options panel) |
 | Options location | Game Menu -> Options -> AddOns -> MiniMythicKeys (usage text, an Open Window button, no settings) |
